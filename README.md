@@ -100,8 +100,10 @@ snake-game/
 This project is open-source and free to use.
 
 
-This project is open-source and free to use.  <---This is updated by Jayesh to check delta
+This project is open-source and free to use.  <---This is updated by Jayesh to check delta again to test.
 
 ---
 
 If you tell me which language you used (Python, Java, C++, HTML/JS), I can customize the README specifically for that version.
+
+This project is open-source and free to use.  <---This is updated by Jayesh to check delta again to test.
